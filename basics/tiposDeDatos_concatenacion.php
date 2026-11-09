@@ -53,9 +53,6 @@
     $numDado = $numerosVector[$numAleatorio-10];
     echo $numDado;
 
-
-
-
     ?>
 </body>
 </html>
