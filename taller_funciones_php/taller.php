@@ -8,6 +8,17 @@
 <body>
     <h2>Ejercicio 2</h2>
     <?php 
+    //-----------------Ejercicio 1--------------------------
+    echo "<h2> Ejercicio 1 </h2><br>";
+    //Configura la zona horaria del sistema (ejemplo: Colombia)
+    date_default_timezone_set("America/Bogota");
+
+    echo "Fecha completa (día/mes/año): " . date("d/m/Y") . "<br>";
+    echo "Fecha con mes en texto: " . date("d \d\\e F \d\\e Y") . "<br>";
+    echo "Hora en formato 24 horas: " . date("H:i:s") . "<br>";
+    echo "Hora en formato 12 horas (AM/PM): " . date("h:i:s A") . "<br>";
+    echo "Fecha y hora completa (ISO / formato estándar): " . date("Y-m-d H:i:s") . "<br>";
+    echo "Día de la semana y fecha corta: " . date("l, d-m-Y");
     //---------------Ejercicio 2---------------------
     //Variables
     $a = 5;
